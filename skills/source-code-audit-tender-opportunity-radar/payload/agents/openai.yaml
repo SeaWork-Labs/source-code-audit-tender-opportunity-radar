@@ -1,0 +1,19 @@
+display_name: "源代码审计招投标商机雷达"
+display_name_en: "Source Code Audit Tender Opportunity Radar"
+short_description: "发现源代码审计采购商机，核验审计范围、代码规模、检测项与整改交付条款"
+description: "查询源代码审计方向的招标公告、中标（成交）结果、采购意向与变更澄清，覆盖源代码安全审计服务、第三方与外包代码审计、代码审查与安全评估、静态代码分析（SAST）工具与代码审计平台、软件成分分析（SCA）与开源组件漏洞审计、软件供应链安全与开发安全（DevSecOps）平台，以及审计服务、工具许可与驻场运营三类形态。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、公告原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。审计范围与代码规模、检测项与工具要求、交付物与整改要求一律以公告原文为准，不预设审计结论，不代为审计源代码。"
+default_prompt: "使用 $source-code-audit-tender-opportunity-radar 查找源代码审计商机，并依据公告核验审计范围与代码规模、检测项与工具要求、交付物与整改条款。"
+examples_zh:
+  - "查全国近30天源代码安全审计服务与代码审计平台的招标公告，先看第1页。"
+  - "核验这份招标是否写明审计范围与代码规模、检测项与工具要求、交付物与整改条款。"
+  - "分析近6个月代码审计与开源组件审计项目公告的地区分布，区分审计服务、工具许可与驻场运营，说明样本范围与限制。"
+examples_en:
+  - "Find source code security audit service and code audit platform tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the audit scope and code volume, detection items and tool requirements, deliverables and remediation terms."
+  - "Analyze the regional distribution of code audit and open-source component audit notices over the last six months, separating audit services, tool licensing and on-site operations, and state the sample limits."
+interface:
+  display_name: "源代码审计招投标商机雷达"
+  short_description: "发现源代码审计采购商机，核验审计范围、代码规模、检测项与整改交付条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $source-code-audit-tender-opportunity-radar 查找并核验源代码审计商机。"
